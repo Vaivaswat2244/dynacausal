@@ -61,12 +61,41 @@ ensure_pf() {
   curl -sf -o /dev/null localhost:3100/ready || { nohup kubectl port-forward -n monitoring svc/loki 3100:3100 >/dev/null 2>&1 & sleep 3; }
 }
 
+# Jaeger keeps every span in memory. After about two days of recording
+# (batch A, Nov 2026) its query API stopped answering within 300 s and every
+# later export failed. So the trace store is emptied after each run: restart
+# the Jaeger pod, wait until it is ready, and drop the old port-forward (it
+# points at the dead pod). This happens inside the settle pause between runs.
+reset_jaeger() {
+  kubectl -n monitoring rollout restart deploy/jaeger >/dev/null
+  kubectl -n monitoring rollout status deploy/jaeger --timeout=180s >/dev/null || echo "[$(date +%T)] WARNING jaeger not ready after restart"
+  pkill -f "port-forward -n monitoring svc/jaeger-quer[y]" || true
+}
+
+# Export one run, try a second time if the first fails, and stop the whole
+# batch (exit 3) after MAX_FAILS failed runs in a row, so a broken export
+# cannot silently waste the rest of a batch.
+FAILS=0
+MAX_FAILS=${MAX_FAILS:-2}
 export_and_check() {
-  ensure_pf
-  if python3 "$HERE/export_telemetry.py" "$1"; then
+  local ok=0
+  for attempt in 1 2; do
+    ensure_pf
+    if python3 "$HERE/export_telemetry.py" "$1"; then ok=1; break; fi
+    echo "[$(date +%T)] export attempt $attempt failed for $1"
+    sleep 20
+  done
+  if [ "$ok" = 1 ]; then
+    FAILS=0
     echo "[$(date +%T)] $(python3 "$HERE/impact_check.py" "$1")"
   else
+    FAILS=$((FAILS + 1))
     echo "[$(date +%T)] EXPORT FAILED $1"
+  fi
+  reset_jaeger
+  if [ "$FAILS" -ge "$MAX_FAILS" ]; then
+    echo "[$(date +%T)] ABORT: $FAILS runs in a row failed to export"
+    exit 3
   fi
 }
 
