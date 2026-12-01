@@ -24,6 +24,12 @@ MIN_PRE=${MIN_PRE:-420}    # fault starts no earlier than this (420 = 120 s hist
 MIN_POST=${MIN_POST:-120}  # and leaves at least this much time after it ends
 SETTLE_S=${SETTLE_S:-60}   # pause between runs
 HERE=$(cd "$(dirname "$0")" && pwd)
+
+# The two trace-sampling settings of batch B are no longer recorded: sampling
+# is applied at export anyway, so scripts/sample_traces.py builds them on the
+# laptop from batch A runs. This guard makes a chain that was started before
+# that decision skip those folders.
+case "$OUT" in *B_sample*) echo "skip $OUT: sampling settings are built on the laptop from batch A"; exit 0 ;; esac
 STATE="$HERE/state.json"   # written by set_monitoring.sh / set_traffic.sh / set_limits.sh
 mkdir -p "$OUT"
 

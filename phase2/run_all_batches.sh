@@ -35,15 +35,13 @@ for b in "$@"; do
     A0) # no-fault runs
       baseline
       run ./run_experiments.sh "$ROOT/A0" --none 20 ;;
-    B)  # monitoring detail: scrape interval, then trace sampling
+    B)  # monitoring detail: scrape interval
       for scrape in 5s 30s 60s; do
         ./set_monitoring.sh "$scrape" 1.0
         [ "$ABORTED" = 1 ] || SERVICES="$D1" FAULTS="cpu mem delay loss" run ./run_experiments.sh "$ROOT/B_scrape${scrape}"
       done
-      for sample in 0.1 0.01; do
-        ./set_monitoring.sh 15s "$sample"
-        [ "$ABORTED" = 1 ] || SERVICES="$D1" FAULTS="cpu mem delay loss" run ./run_experiments.sh "$ROOT/B_sample${sample}"
-      done
+      # trace sampling (10%, 1%) is built on the laptop from batch A runs:
+      # scripts/sample_traces.py
       baseline ;;
     C)  # fault types the model never saw
       baseline

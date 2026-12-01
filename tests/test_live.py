@@ -141,3 +141,27 @@ def test_impact_flag_needs_a_real_rise(tmp_path):
     assert run("b_cpu", 1500, [None] * 100)["reason"] == ["p95_rose_50pct"]
     assert run("c_cpu", 1000, [14] * 5 + [None] * 95)["reason"] == ["err_share_rose_0.05"]
     assert run("d_cpu", 1400, [14] * 4 + [None] * 96)["impactful"] is False
+
+
+def test_sample_run_keeps_whole_traces(tmp_path):
+    """Sampling drops or keeps a trace as a unit and leaves metrics untouched."""
+    import pandas as pd
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+    from sample_traces import sample_run
+
+    src = tmp_path / "src"; src.mkdir()
+    low, high = "0" * 32, "f" * 32            # lowest id is always kept, highest never (ratio < 1)
+    pd.DataFrame({"traceID": [low, low, high, high, high], "spanID": list("abcde"),
+                  "parentSpanID": ["", "a", "", "c", "c"]}).to_csv(src / "traces.csv", index=False)
+    (src / "metrics.csv").write_text("time,x\n1,2\n")
+    (src / "logs.csv").write_text("time\n")
+    (src / "run.json").write_text("{}"); (src / "inject_time.txt").write_text("0")
+
+    kept, total = sample_run(src, tmp_path / "dst", 0.5)
+    assert (kept, total) == (2, 5)
+    out = pd.read_csv(tmp_path / "dst" / "traces.csv", dtype=str)
+    assert set(out["traceID"]) == {low}
+    assert len(pd.read_csv(tmp_path / "dst" / "traces_full.csv")) == 5
+    assert (tmp_path / "dst" / "metrics.csv").read_text() == "time,x\n1,2\n"
