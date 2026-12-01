@@ -41,11 +41,22 @@ import pandas as pd
 from baro.anomaly_detection import bocpd
 from baro.root_cause_analysis import robust_scorer
 
-from src.data.live import LIVE_RENAME
+from src.data.live import LIVE_FAMILY_MAP, LIVE_RENAME
 from src.data.loaders import OB_SERVICES
 from src.live_report import full_report
 
 GRID_S, T = 15, 20   # only used so the shared report code can read the record
+
+# --families used: give BARO only the metric families the model also gets
+# (cpu, memory, network receive). With all six families its ranking on the
+# live runs is led by the disk-write columns: they are 0 for most of the
+# pre-fault period, so their spread is 0, RobustScaler leaves them unscaled,
+# and one write burst of raw bytes outranks every real change (batch A: the
+# top service was cartservice in 78 of 162 runs). The package is still used
+# unchanged; only its input columns differ. Output folders get the suffix
+# "_used".
+USED_FAMILIES = tuple(LIVE_FAMILY_MAP.values())
+SUFFIX = ""
 
 
 def service_scores(ranked_cols) -> list[float]:
@@ -62,9 +73,11 @@ def service_scores(ranked_cols) -> list[float]:
 def run_baro(run_dir: Path, mode: str) -> dict:
     meta = json.loads((run_dir / "run.json").read_text())
     data = pd.read_csv(run_dir / "metrics.csv")
+    if SUFFIX:
+        data = data[["time"] + [c for c in data.columns if c.endswith(USED_FAMILIES)]]
     label = OB_SERVICES.index(meta["service"]) if meta.get("inject_time") else None
     rec = {"run": f"{run_dir.parent.name}/{run_dir.name}", "meta": meta, "label": label,
-           "inject_idx": None, "grid_s": GRID_S, "T": T, "method": f"baro_{mode}",
+           "inject_idx": None, "grid_s": GRID_S, "T": T, "method": f"baro_{mode}{SUFFIX}",
            "single": "at" if mode == "inject" else "free",
            "services": list(OB_SERVICES), "windows": [], "note": None}
     t0 = time.perf_counter()
@@ -94,7 +107,8 @@ def run_baro(run_dir: Path, mode: str) -> dict:
 
 def _job(args):
     """One (run, mode) in a worker; reuses the output file when it exists."""
-    rd, mode, out_file = args
+    global SUFFIX
+    rd, mode, out_file, SUFFIX = args
     if out_file.exists():
         return json.loads(out_file.read_text())
     rec = run_baro(rd, mode)
@@ -109,23 +123,27 @@ def main():
     ap.add_argument("runs_root")
     ap.add_argument("--out", default=None)
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--families", choices=["all", "used"], default="all",
+                    help="used = only the three metric families the model gets")
+    ap.add_argument("--modes", nargs="+", default=["inject", "cpd"])
     a = ap.parse_args()
+    sfx = "_used" if a.families == "used" else ""
     root = Path(a.runs_root)
     out_root = Path(a.out or f"results/live_ext/{root.name}")
     jobs = []
-    for mode in ("inject", "cpd"):
-        (out_root / f"baro_{mode}").mkdir(parents=True, exist_ok=True)
+    for mode in a.modes:
+        (out_root / f"baro_{mode}{sfx}").mkdir(parents=True, exist_ok=True)
         for rd in sorted(p.parent for p in root.glob("*_*/*/run.json")):
             svc, fault = rd.parent.name.rsplit("_", 1)
-            jobs.append((rd, mode, out_root / f"baro_{mode}" / f"{svc}_{fault}_{rd.name}.json"))
+            jobs.append((rd, mode, out_root / f"baro_{mode}{sfx}" / f"{svc}_{fault}_{rd.name}.json", sfx))
     with ProcessPoolExecutor(a.jobs) as ex:
         recs = list(ex.map(_job, jobs))
-    for mode in ("inject", "cpd"):
-        mine = [r for r in recs if r["method"] == f"baro_{mode}"]
+    for mode in a.modes:
+        mine = [r for r in recs if r["method"] == f"baro_{mode}{sfx}"]
         rep = full_report(mine, "scores", windowed=False)
         rep["seconds_per_run_median"] = sorted(r["seconds"] for r in mine)[len(mine) // 2]
         rep["runs_without_ranking"] = [r["run"] for r in mine if not r["windows"]]
-        (out_root / f"baro_{mode}" / "report.json").write_text(json.dumps(rep, indent=1))
+        (out_root / f"baro_{mode}{sfx}" / "report.json").write_text(json.dumps(rep, indent=1))
 
 
 if __name__ == "__main__":

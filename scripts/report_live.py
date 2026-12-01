@@ -61,8 +61,8 @@ def render(root: Path) -> str:
         for key, title in (("at_fault_time", "1. Accuracy at fault time (window starting at inject)"),
                            ("no_fault_time", "2. Accuracy without fault time (method's own choice of when)")):
             rows = [[m] + [r[sub]["accuracy"][key][c] for c in ACC] for m, r in reps.items()
-                    if not (key == "at_fault_time" and m == "baro_cpd")
-                    and not (key == "no_fault_time" and m == "baro_inject")]
+                    if not (key == "at_fault_time" and m.startswith("baro_cpd"))
+                    and not (key == "no_fault_time" and m.startswith("baro_inject"))]
             md.append(f"**{title}**\n\n" + table(["method"] + ACC, rows))
         rows = [[m, t["median_s"], t["diagnosed"], t["never_within_fault"], t["share_never"], t["n"]]
                 for m, r in reps.items() if (t := r[sub].get("time_to_diagnosis"))]

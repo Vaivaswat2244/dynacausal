@@ -1,0 +1,1563 @@
+162 runs prepared
+/home/vaivaswat/Documents/projects/MTP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/vaivaswat/Documents/projects/MTP/src/model/encoder.py:95: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.transformer = nn.TransformerEncoder(layer, num_layers=n_layers)
+cartservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 1
+cartservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_disk/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/2: 34 windows, 8 skipped, inject_idx 33, label 1
+cartservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/3: 34 windows, 8 skipped, inject_idx 32, label 1
+checkoutservice_cpu/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_delay/1: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_delay/2: 34 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_delay/3: 35 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_loss/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/3: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/2: 35 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 2
+currencyservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/3: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/1: 35 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_mem/3: 34 windows, 8 skipped, inject_idx 29, label 3
+currencyservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 3
+emailservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_mem/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_mem/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 4
+frontend_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_delay/3: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_disk/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_disk/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_disk/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_loss/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_loss/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_loss/3: 34 windows, 8 skipped, inject_idx 33, label 5
+frontend_mem/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_mem/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_mem/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_socket/1: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_socket/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_socket/3: 34 windows, 8 skipped, inject_idx 31, label 5
+paymentservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_cpu/3: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_disk/1: 35 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_loss/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/2: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 7
+productcatalogservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_cpu/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 8
+productcatalogservice_loss/1: 34 windows, 8 skipped, inject_idx 33, label 8
+productcatalogservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_socket/3: 34 windows, 8 skipped, inject_idx 31, label 8
+recommendationservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/3: 35 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_disk/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/1: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_socket/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 9
+shippingservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_cpu/3: 34 windows, 8 skipped, inject_idx 33, label 11
+shippingservice_delay/1: 35 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/3: 34 windows, 8 skipped, inject_idx 33, label 11
+{
+ "all": {
+  "n": 162,
+  "at_fault_time": {
+   "AC@1": 0.4074074074074074,
+   "AC@3": 0.6111111111111112,
+   "AC@5": 0.7160493827160493,
+   "Avg@5": 0.5814814814814815,
+   "MRR": 0.5498895480376962,
+   "n": 162
+  },
+  "no_fault_time": {
+   "AC@1": 0.30246913580246915,
+   "AC@3": 0.5432098765432098,
+   "AC@5": 0.6728395061728395,
+   "Avg@5": 0.5135802469135802,
+   "MRR": 0.47751634510893765,
+   "n": 162
+  }
+ },
+ "impactful": {
+  "n": 97,
+  "at_fault_time": {
+   "AC@1": 0.5360824742268041,
+   "AC@3": 0.711340206185567,
+   "AC@5": 0.8144329896907216,
+   "Avg@5": 0.6907216494845361,
+   "MRR": 0.6561383347465821,
+   "n": 97
+  },
+  "no_fault_time": {
+   "AC@1": 0.38144329896907214,
+   "AC@3": 0.6185567010309279,
+   "AC@5": 0.711340206185567,
+   "Avg@5": 0.5752577319587628,
+   "MRR": 0.5401574656729295,
+   "n": 97
+  }
+ }
+}
+/home/vaivaswat/Documents/projects/MTP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/vaivaswat/Documents/projects/MTP/src/model/encoder.py:95: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.transformer = nn.TransformerEncoder(layer, num_layers=n_layers)
+cartservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 1
+cartservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_disk/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/2: 34 windows, 8 skipped, inject_idx 33, label 1
+cartservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/3: 34 windows, 8 skipped, inject_idx 32, label 1
+checkoutservice_cpu/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_delay/1: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_delay/2: 34 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_delay/3: 35 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_loss/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/3: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/2: 35 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 2
+currencyservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/3: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/1: 35 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_mem/3: 34 windows, 8 skipped, inject_idx 29, label 3
+currencyservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 3
+emailservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_mem/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_mem/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 4
+frontend_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_delay/3: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_disk/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_disk/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_disk/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_loss/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_loss/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_loss/3: 34 windows, 8 skipped, inject_idx 33, label 5
+frontend_mem/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_mem/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_mem/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_socket/1: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_socket/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_socket/3: 34 windows, 8 skipped, inject_idx 31, label 5
+paymentservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_cpu/3: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_disk/1: 35 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_loss/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/2: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 7
+productcatalogservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_cpu/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 8
+productcatalogservice_loss/1: 34 windows, 8 skipped, inject_idx 33, label 8
+productcatalogservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_socket/3: 34 windows, 8 skipped, inject_idx 31, label 8
+recommendationservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/3: 35 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_disk/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/1: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_socket/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 9
+shippingservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_cpu/3: 34 windows, 8 skipped, inject_idx 33, label 11
+shippingservice_delay/1: 35 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/3: 34 windows, 8 skipped, inject_idx 33, label 11
+{
+ "all": {
+  "n": 162,
+  "at_fault_time": {
+   "AC@1": 0.25308641975308643,
+   "AC@3": 0.3950617283950617,
+   "AC@5": 0.5740740740740741,
+   "Avg@5": 0.40864197530864194,
+   "MRR": 0.40645743145743146,
+   "n": 162
+  },
+  "no_fault_time": {
+   "AC@1": 0.2777777777777778,
+   "AC@3": 0.4876543209876543,
+   "AC@5": 0.654320987654321,
+   "Avg@5": 0.47777777777777775,
+   "MRR": 0.45111543120802383,
+   "n": 162
+  }
+ },
+ "impactful": {
+  "n": 97,
+  "at_fault_time": {
+   "AC@1": 0.3402061855670103,
+   "AC@3": 0.4020618556701031,
+   "AC@5": 0.5670103092783505,
+   "Avg@5": 0.43298969072164945,
+   "MRR": 0.4568360333824251,
+   "n": 97
+  },
+  "no_fault_time": {
+   "AC@1": 0.35051546391752575,
+   "AC@3": 0.5773195876288659,
+   "AC@5": 0.7010309278350515,
+   "Avg@5": 0.554639175257732,
+   "MRR": 0.5202793769804079,
+   "n": 97
+  }
+ }
+}
+/home/vaivaswat/Documents/projects/MTP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/vaivaswat/Documents/projects/MTP/src/model/encoder.py:95: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.transformer = nn.TransformerEncoder(layer, num_layers=n_layers)
+cartservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 1
+cartservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_disk/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/2: 34 windows, 8 skipped, inject_idx 33, label 1
+cartservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/3: 34 windows, 8 skipped, inject_idx 32, label 1
+checkoutservice_cpu/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_delay/1: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_delay/2: 34 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_delay/3: 35 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_loss/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/3: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/2: 35 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 2
+currencyservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/3: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/1: 35 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_mem/3: 34 windows, 8 skipped, inject_idx 29, label 3
+currencyservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 3
+emailservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_mem/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_mem/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 4
+frontend_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_delay/3: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_disk/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_disk/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_disk/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_loss/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_loss/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_loss/3: 34 windows, 8 skipped, inject_idx 33, label 5
+frontend_mem/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_mem/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_mem/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_socket/1: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_socket/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_socket/3: 34 windows, 8 skipped, inject_idx 31, label 5
+paymentservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_cpu/3: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_disk/1: 35 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_loss/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/2: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 7
+productcatalogservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_cpu/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 8
+productcatalogservice_loss/1: 34 windows, 8 skipped, inject_idx 33, label 8
+productcatalogservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_socket/3: 34 windows, 8 skipped, inject_idx 31, label 8
+recommendationservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/3: 35 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_disk/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/1: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_socket/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 9
+shippingservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_cpu/3: 34 windows, 8 skipped, inject_idx 33, label 11
+shippingservice_delay/1: 35 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/3: 34 windows, 8 skipped, inject_idx 33, label 11
+{
+ "all": {
+  "n": 162,
+  "at_fault_time": {
+   "AC@1": 0.24074074074074073,
+   "AC@3": 0.41975308641975306,
+   "AC@5": 0.5987654320987654,
+   "Avg@5": 0.4234567901234568,
+   "MRR": 0.40752053159460566,
+   "n": 162
+  },
+  "no_fault_time": {
+   "AC@1": 0.21604938271604937,
+   "AC@3": 0.46296296296296297,
+   "AC@5": 0.6790123456790124,
+   "Avg@5": 0.4617283950617284,
+   "MRR": 0.41745363689808135,
+   "n": 162
+  }
+ },
+ "impactful": {
+  "n": 97,
+  "at_fault_time": {
+   "AC@1": 0.24742268041237114,
+   "AC@3": 0.41237113402061853,
+   "AC@5": 0.6288659793814433,
+   "Avg@5": 0.43092783505154636,
+   "MRR": 0.4148956427306943,
+   "n": 97
+  },
+  "no_fault_time": {
+   "AC@1": 0.20618556701030927,
+   "AC@3": 0.4536082474226804,
+   "AC@5": 0.6804123711340206,
+   "Avg@5": 0.4577319587628866,
+   "MRR": 0.4141592657056575,
+   "n": 97
+  }
+ }
+}
+/home/vaivaswat/Documents/projects/MTP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/vaivaswat/Documents/projects/MTP/src/model/encoder.py:95: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.transformer = nn.TransformerEncoder(layer, num_layers=n_layers)
+cartservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 1
+cartservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_disk/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/2: 34 windows, 8 skipped, inject_idx 33, label 1
+cartservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/3: 34 windows, 8 skipped, inject_idx 32, label 1
+checkoutservice_cpu/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_delay/1: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_delay/2: 34 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_delay/3: 35 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_loss/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/3: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/2: 35 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 2
+currencyservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/3: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/1: 35 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_mem/3: 34 windows, 8 skipped, inject_idx 29, label 3
+currencyservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 3
+emailservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_mem/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_mem/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 4
+frontend_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_delay/3: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_disk/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_disk/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_disk/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_loss/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_loss/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_loss/3: 34 windows, 8 skipped, inject_idx 33, label 5
+frontend_mem/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_mem/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_mem/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_socket/1: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_socket/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_socket/3: 34 windows, 8 skipped, inject_idx 31, label 5
+paymentservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_cpu/3: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_disk/1: 35 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_loss/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/2: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 7
+productcatalogservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_cpu/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 8
+productcatalogservice_loss/1: 34 windows, 8 skipped, inject_idx 33, label 8
+productcatalogservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_socket/3: 34 windows, 8 skipped, inject_idx 31, label 8
+recommendationservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/3: 35 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_disk/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/1: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_socket/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 9
+shippingservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_cpu/3: 34 windows, 8 skipped, inject_idx 33, label 11
+shippingservice_delay/1: 35 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/3: 34 windows, 8 skipped, inject_idx 33, label 11
+{
+ "all": {
+  "n": 162,
+  "at_fault_time": {
+   "AC@1": 0.2345679012345679,
+   "AC@3": 0.4074074074074074,
+   "AC@5": 0.5679012345679012,
+   "Avg@5": 0.4111111111111111,
+   "MRR": 0.40617528904565947,
+   "n": 162
+  },
+  "no_fault_time": {
+   "AC@1": 0.25308641975308643,
+   "AC@3": 0.46296296296296297,
+   "AC@5": 0.6358024691358025,
+   "Avg@5": 0.45925925925925926,
+   "MRR": 0.43367626886145405,
+   "n": 162
+  }
+ },
+ "impactful": {
+  "n": 97,
+  "at_fault_time": {
+   "AC@1": 0.29896907216494845,
+   "AC@3": 0.422680412371134,
+   "AC@5": 0.5773195876288659,
+   "Avg@5": 0.44742268041237115,
+   "MRR": 0.45256095565373916,
+   "n": 97
+  },
+  "no_fault_time": {
+   "AC@1": 0.28865979381443296,
+   "AC@3": 0.5257731958762887,
+   "AC@5": 0.6701030927835051,
+   "Avg@5": 0.511340206185567,
+   "MRR": 0.4767877597774505,
+   "n": 97
+  }
+ }
+}
+/home/vaivaswat/Documents/projects/MTP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/vaivaswat/Documents/projects/MTP/src/model/encoder.py:95: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.transformer = nn.TransformerEncoder(layer, num_layers=n_layers)
+cartservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 1
+cartservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_disk/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/2: 34 windows, 8 skipped, inject_idx 33, label 1
+cartservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/3: 34 windows, 8 skipped, inject_idx 32, label 1
+checkoutservice_cpu/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_delay/1: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_delay/2: 34 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_delay/3: 35 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_loss/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/3: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/2: 35 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 2
+currencyservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/3: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/1: 35 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_mem/3: 34 windows, 8 skipped, inject_idx 29, label 3
+currencyservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 3
+emailservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_mem/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_mem/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 4
+frontend_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_delay/3: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_disk/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_disk/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_disk/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_loss/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_loss/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_loss/3: 34 windows, 8 skipped, inject_idx 33, label 5
+frontend_mem/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_mem/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_mem/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_socket/1: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_socket/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_socket/3: 34 windows, 8 skipped, inject_idx 31, label 5
+paymentservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_cpu/3: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_disk/1: 35 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_loss/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/2: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 7
+productcatalogservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_cpu/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 8
+productcatalogservice_loss/1: 34 windows, 8 skipped, inject_idx 33, label 8
+productcatalogservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_socket/3: 34 windows, 8 skipped, inject_idx 31, label 8
+recommendationservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/3: 35 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_disk/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/1: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_socket/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 9
+shippingservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_cpu/3: 34 windows, 8 skipped, inject_idx 33, label 11
+shippingservice_delay/1: 35 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/3: 34 windows, 8 skipped, inject_idx 33, label 11
+{
+ "all": {
+  "n": 162,
+  "at_fault_time": {
+   "AC@1": 0.2345679012345679,
+   "AC@3": 0.4012345679012346,
+   "AC@5": 0.5740740740740741,
+   "Avg@5": 0.4049382716049383,
+   "MRR": 0.39945887445887446,
+   "n": 162
+  },
+  "no_fault_time": {
+   "AC@1": 0.2037037037037037,
+   "AC@3": 0.41975308641975306,
+   "AC@5": 0.6728395061728395,
+   "Avg@5": 0.44074074074074077,
+   "MRR": 0.4015530080344895,
+   "n": 162
+  }
+ },
+ "impactful": {
+  "n": 97,
+  "at_fault_time": {
+   "AC@1": 0.23711340206185566,
+   "AC@3": 0.38144329896907214,
+   "AC@5": 0.5876288659793815,
+   "Avg@5": 0.4020618556701031,
+   "MRR": 0.39944362624775,
+   "n": 97
+  },
+  "no_fault_time": {
+   "AC@1": 0.20618556701030927,
+   "AC@3": 0.44329896907216493,
+   "AC@5": 0.6804123711340206,
+   "Avg@5": 0.4577319587628866,
+   "MRR": 0.40963426607756503,
+   "n": 97
+  }
+ }
+}
+/home/vaivaswat/Documents/projects/MTP/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/vaivaswat/Documents/projects/MTP/src/model/encoder.py:95: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.transformer = nn.TransformerEncoder(layer, num_layers=n_layers)
+cartservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 1
+cartservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 1
+cartservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_disk/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_loss/2: 34 windows, 8 skipped, inject_idx 33, label 1
+cartservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 1
+cartservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 1
+cartservice_socket/3: 34 windows, 8 skipped, inject_idx 32, label 1
+checkoutservice_cpu/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_delay/1: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_delay/2: 34 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_delay/3: 35 windows, 8 skipped, inject_idx 29, label 2
+checkoutservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 2
+checkoutservice_loss/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_mem/3: 34 windows, 8 skipped, inject_idx 33, label 2
+checkoutservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/2: 35 windows, 8 skipped, inject_idx 30, label 2
+checkoutservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 2
+currencyservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_disk/3: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/1: 35 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_mem/1: 34 windows, 8 skipped, inject_idx 31, label 3
+currencyservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_mem/3: 34 windows, 8 skipped, inject_idx 29, label 3
+currencyservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 3
+currencyservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 3
+currencyservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 3
+emailservice_cpu/1: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_cpu/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_cpu/3: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 4
+emailservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 4
+emailservice_mem/2: 34 windows, 8 skipped, inject_idx 33, label 4
+emailservice_mem/3: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 4
+emailservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 4
+emailservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 4
+frontend_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_cpu/3: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_delay/2: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_delay/3: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_disk/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_disk/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_disk/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_loss/1: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_loss/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_loss/3: 34 windows, 8 skipped, inject_idx 33, label 5
+frontend_mem/1: 34 windows, 8 skipped, inject_idx 32, label 5
+frontend_mem/2: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_mem/3: 34 windows, 8 skipped, inject_idx 29, label 5
+frontend_socket/1: 34 windows, 8 skipped, inject_idx 30, label 5
+frontend_socket/2: 34 windows, 8 skipped, inject_idx 31, label 5
+frontend_socket/3: 34 windows, 8 skipped, inject_idx 31, label 5
+paymentservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_cpu/3: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_delay/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_disk/1: 35 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_loss/1: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/2: 34 windows, 8 skipped, inject_idx 29, label 7
+paymentservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_mem/2: 34 windows, 8 skipped, inject_idx 31, label 7
+paymentservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/1: 34 windows, 8 skipped, inject_idx 32, label 7
+paymentservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 7
+paymentservice_socket/3: 34 windows, 8 skipped, inject_idx 29, label 7
+productcatalogservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_cpu/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_delay/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_delay/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_disk/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_disk/3: 34 windows, 8 skipped, inject_idx 29, label 8
+productcatalogservice_loss/1: 34 windows, 8 skipped, inject_idx 33, label 8
+productcatalogservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_loss/3: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/1: 34 windows, 8 skipped, inject_idx 32, label 8
+productcatalogservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_mem/3: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 8
+productcatalogservice_socket/2: 34 windows, 8 skipped, inject_idx 31, label 8
+productcatalogservice_socket/3: 34 windows, 8 skipped, inject_idx 31, label 8
+recommendationservice_cpu/1: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_cpu/3: 35 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_delay/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_delay/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_disk/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/1: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/2: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_loss/3: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 9
+recommendationservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 9
+recommendationservice_socket/1: 34 windows, 8 skipped, inject_idx 33, label 9
+recommendationservice_socket/2: 34 windows, 8 skipped, inject_idx 32, label 9
+recommendationservice_socket/3: 34 windows, 8 skipped, inject_idx 30, label 9
+shippingservice_cpu/1: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_cpu/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_cpu/3: 34 windows, 8 skipped, inject_idx 33, label 11
+shippingservice_delay/1: 35 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_delay/2: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_delay/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_disk/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_disk/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_disk/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_loss/1: 34 windows, 8 skipped, inject_idx 32, label 11
+shippingservice_loss/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_loss/3: 34 windows, 8 skipped, inject_idx 29, label 11
+shippingservice_mem/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_mem/3: 34 windows, 8 skipped, inject_idx 31, label 11
+shippingservice_socket/1: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/2: 34 windows, 8 skipped, inject_idx 30, label 11
+shippingservice_socket/3: 34 windows, 8 skipped, inject_idx 33, label 11
+{
+ "all": {
+  "n": 162,
+  "at_fault_time": {
+   "AC@1": 0.24691358024691357,
+   "AC@3": 0.4012345679012346,
+   "AC@5": 0.5864197530864198,
+   "Avg@5": 0.41975308641975306,
+   "MRR": 0.4107488019525056,
+   "n": 162
+  },
+  "no_fault_time": {
+   "AC@1": 0.24691358024691357,
+   "AC@3": 0.48148148148148145,
+   "AC@5": 0.6851851851851852,
+   "Avg@5": 0.4679012345679013,
+   "MRR": 0.4325692996989293,
+   "n": 162
+  }
+ },
+ "impactful": {
+  "n": 97,
+  "at_fault_time": {
+   "AC@1": 0.28865979381443296,
+   "AC@3": 0.41237113402061853,
+   "AC@5": 0.6185567010309279,
+   "Avg@5": 0.44536082474226807,
+   "MRR": 0.4402020945835379,
+   "n": 97
+  },
+  "no_fault_time": {
+   "AC@1": 0.28865979381443296,
+   "AC@3": 0.5360824742268041,
+   "AC@5": 0.7216494845360825,
+   "Avg@5": 0.5237113402061856,
+   "MRR": 0.4770049538090775,
+   "n": 97
+  }
+ }
+}
+MODEL_EVAL_DONE
+inject cartservice_cpu/2: 0.2s  
+inject cartservice_cpu/3: 0.2s  
+inject cartservice_delay/1: 0.2s  
+inject cartservice_cpu/1: 0.2s  
+inject cartservice_delay/3: 0.2s  
+inject cartservice_delay/2: 0.2s  
+inject cartservice_disk/1: 0.2s  
+inject cartservice_disk/2: 0.2s  
+inject cartservice_disk/3: 0.2s  
+inject cartservice_loss/2: 0.2s  
+inject cartservice_loss/1: 0.3s  
+inject cartservice_loss/3: 0.2s  
+inject cartservice_mem/2: 0.2s  
+inject cartservice_mem/3: 0.2s  
+inject cartservice_mem/1: 0.2s  
+inject cartservice_socket/1: 0.2s  
+inject cartservice_socket/3: 0.2s  
+inject cartservice_socket/2: 0.2s  
+inject checkoutservice_cpu/1: 0.2s  
+inject checkoutservice_cpu/2: 0.2s  
+inject checkoutservice_cpu/3: 0.2s  
+inject checkoutservice_delay/2: 0.2s  
+inject checkoutservice_delay/1: 0.2s  
+inject checkoutservice_delay/3: 0.2s  
+inject checkoutservice_disk/1: 0.2s  
+inject checkoutservice_loss/1: 0.2s  
+inject checkoutservice_disk/2: 0.2s  
+inject checkoutservice_disk/3: 0.3s  
+inject checkoutservice_loss/2: 0.2s  
+inject checkoutservice_loss/3: 0.2s  
+inject checkoutservice_mem/1: 0.2s  
+inject checkoutservice_mem/2: 0.2s  
+inject checkoutservice_mem/3: 0.2s  
+inject checkoutservice_socket/2: 0.2s  
+inject checkoutservice_socket/1: 0.2s  
+inject checkoutservice_socket/3: 0.2s  
+inject currencyservice_cpu/2: 0.2s  
+inject currencyservice_cpu/1: 0.2s  
+inject currencyservice_cpu/3: 0.2s  
+inject currencyservice_delay/1: 0.2s  
+inject currencyservice_disk/2: 0.2s  
+inject currencyservice_delay/2: 0.2s  
+inject currencyservice_disk/1: 0.2s  
+inject currencyservice_delay/3: 0.2s  
+inject currencyservice_disk/3: 0.2s  
+inject currencyservice_loss/3: 0.2s  
+inject currencyservice_loss/1: 0.2s  
+inject currencyservice_loss/2: 0.2s  
+inject currencyservice_mem/1: 0.2s  
+inject currencyservice_mem/2: 0.2s  
+inject currencyservice_mem/3: 0.2s  
+inject currencyservice_socket/1: 0.2s  
+inject currencyservice_socket/2: 0.2s  
+inject currencyservice_socket/3: 0.2s  
+inject emailservice_cpu/2: 0.2s  
+inject emailservice_cpu/1: 0.3s  
+inject emailservice_cpu/3: 0.2s  
+inject emailservice_delay/1: 0.2s  
+inject emailservice_delay/2: 0.2s  
+inject emailservice_delay/3: 0.2s  
+inject emailservice_disk/1: 0.2s  
+inject emailservice_disk/2: 0.2s  
+inject emailservice_disk/3: 0.2s  
+inject emailservice_loss/1: 0.2s  
+inject emailservice_loss/2: 0.2s  
+inject emailservice_loss/3: 0.2s  
+inject emailservice_mem/1: 0.2s  
+inject emailservice_mem/3: 0.2s  
+inject emailservice_mem/2: 0.3s  
+inject emailservice_socket/3: 0.2s  
+inject emailservice_socket/1: 0.2s  
+inject emailservice_socket/2: 0.2s  
+inject frontend_cpu/1: 0.2s  
+inject frontend_cpu/3: 0.2s  
+inject frontend_delay/1: 0.2s  
+inject frontend_cpu/2: 0.4s  
+inject frontend_delay/2: 0.3s  
+inject frontend_delay/3: 0.2s  
+inject frontend_disk/2: 0.2s  
+inject frontend_disk/1: 0.3s  
+inject frontend_disk/3: 0.2s  
+inject frontend_loss/1: 0.2s  
+inject frontend_mem/1: 0.2s  
+inject frontend_loss/2: 0.2s  
+inject frontend_loss/3: 0.2s  
+inject frontend_mem/2: 0.2s  
+inject frontend_mem/3: 0.2s  
+inject frontend_socket/1: 0.2s  
+inject frontend_socket/2: 0.2s  
+inject frontend_socket/3: 0.2s  
+inject paymentservice_cpu/1: 0.2s  
+inject paymentservice_cpu/3: 0.2s  
+inject paymentservice_cpu/2: 0.3s  
+inject paymentservice_delay/1: 0.2s  
+inject paymentservice_delay/2: 0.3s  
+inject paymentservice_delay/3: 0.2s  
+inject paymentservice_disk/1: 0.3s  
+inject paymentservice_disk/2: 0.3s  
+inject paymentservice_disk/3: 0.2s  
+inject paymentservice_loss/1: 0.3s  
+inject paymentservice_loss/2: 0.3s  
+inject paymentservice_mem/1: 0.2s  
+inject paymentservice_loss/3: 0.3s  
+inject paymentservice_mem/2: 0.3s  
+inject paymentservice_mem/3: 0.2s  
+inject paymentservice_socket/1: 0.3s  
+inject paymentservice_socket/2: 0.3s  
+inject paymentservice_socket/3: 0.2s  
+inject productcatalogservice_cpu/1: 0.2s  
+inject productcatalogservice_cpu/2: 0.3s  
+inject productcatalogservice_cpu/3: 0.2s  
+inject productcatalogservice_delay/1: 0.3s  
+inject productcatalogservice_delay/2: 0.3s  
+inject productcatalogservice_disk/1: 0.2s  
+inject productcatalogservice_delay/3: 0.3s  
+inject productcatalogservice_disk/2: 0.2s  
+inject productcatalogservice_disk/3: 0.2s  
+inject productcatalogservice_loss/1: 0.3s  
+inject productcatalogservice_loss/2: 0.3s  
+inject productcatalogservice_loss/3: 0.3s  
+inject productcatalogservice_mem/1: 0.3s  
+inject productcatalogservice_mem/2: 0.2s  
+inject productcatalogservice_mem/3: 0.2s  
+inject productcatalogservice_socket/1: 0.2s  
+inject productcatalogservice_socket/2: 0.2s  
+inject productcatalogservice_socket/3: 0.3s  
+inject recommendationservice_cpu/1: 0.3s  
+inject recommendationservice_cpu/2: 0.3s  
+inject recommendationservice_cpu/3: 0.2s  
+inject recommendationservice_delay/1: 0.3s  
+inject recommendationservice_delay/2: 0.2s  
+inject recommendationservice_disk/1: 0.2s  
+inject recommendationservice_delay/3: 0.2s  
+inject recommendationservice_disk/2: 0.2s  
+inject recommendationservice_disk/3: 0.2s  
+inject recommendationservice_loss/2: 0.2s  
+inject recommendationservice_loss/1: 0.3s  
+inject recommendationservice_loss/3: 0.2s  
+inject recommendationservice_mem/1: 0.2s  
+inject recommendationservice_mem/2: 0.2s  
+inject recommendationservice_mem/3: 0.2s  
+inject recommendationservice_socket/1: 0.2s  
+inject recommendationservice_socket/2: 0.2s  
+inject recommendationservice_socket/3: 0.2s  
+inject shippingservice_cpu/1: 0.2s  
+inject shippingservice_cpu/2: 0.3s  
+inject shippingservice_cpu/3: 0.2s  
+inject shippingservice_delay/2: 0.2s  
+inject shippingservice_delay/1: 0.2s  
+inject shippingservice_delay/3: 0.2s  
+inject shippingservice_disk/2: 0.2s  
+inject shippingservice_disk/3: 0.2s  
+inject shippingservice_disk/1: 0.3s  
+inject shippingservice_loss/1: 0.2s  
+inject shippingservice_loss/2: 0.2s  
+inject shippingservice_mem/1: 0.2s  
+inject shippingservice_loss/3: 0.2s  
+inject shippingservice_mem/2: 0.2s  
+inject shippingservice_mem/3: 0.2s  
+inject shippingservice_socket/1: 0.2s  
+inject shippingservice_socket/2: 0.2s  
+inject shippingservice_socket/3: 0.2s  
+cpd cartservice_cpu/3: 776.5s [471, 753, 756, 902] 
+cpd cartservice_cpu/1: 875.0s [470, 902] 
+cpd cartservice_cpu/2: 892.1s [479, 769, 902] 
+cpd cartservice_delay/1: 940.7s [504, 717, 817, 819, 901] 
+cpd cartservice_delay/3: 830.0s [459, 710, 765, 822, 825, 826, 830, 846, 901] 
+cpd cartservice_delay/2: 937.1s [465, 539, 555, 901] 
+cpd cartservice_disk/1: 839.9s [257, 614, 840, 902] 
+cpd cartservice_disk/2: 839.4s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd cartservice_disk/3: 656.8s [559, 562, 563, 602, 661, 832, 859, 902] 
+cpd cartservice_loss/3: 675.4s [531, 827, 864, 901] 
+cpd cartservice_loss/1: 791.7s [554, 902] 
+cpd cartservice_loss/2: 816.4s [508, 826, 861, 902] 
+cpd cartservice_mem/1: 959.2s [462, 761, 762, 764, 810, 901] 
+cpd cartservice_mem/3: 927.5s [456, 683, 901] 
+cpd cartservice_mem/2: 1050.5s [445, 596, 601, 812, 839, 857, 865, 867, 881, 901, 902] 
+cpd cartservice_socket/1: 960.8s [474, 490, 540, 902] 
+cpd cartservice_socket/3: 814.4s [391, 449, 573, 623, 646, 654, 672, 675, 705, 710, 714, 715, 717, 781, 782, 902] 
+cpd cartservice_socket/2: 926.7s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd checkoutservice_cpu/2: 931.5s [436, 454, 484, 520, 598, 902] 
+cpd checkoutservice_cpu/1: 1064.5s [221, 259, 461, 616, 629, 885, 901] 
+cpd checkoutservice_cpu/3: 884.4s [446, 594, 619, 719, 901] 
+cpd checkoutservice_delay/1: 1090.3s [477, 645, 659, 812, 901] 
+cpd checkoutservice_delay/2: 1025.4s [457, 596, 901] 
+cpd checkoutservice_delay/3: 1057.1s [445, 569, 644, 757, 776, 902] 
+cpd checkoutservice_disk/1: 1067.7s [557, 579, 901] 
+cpd checkoutservice_disk/2: 897.7s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd checkoutservice_disk/3: 986.4s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd checkoutservice_loss/1: 962.1s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd checkoutservice_loss/3: 899.0s [543, 577, 591, 686, 693, 694, 717, 722, 735, 739, 901] 
+cpd checkoutservice_loss/2: 1057.7s [538, 680, 696, 747, 753, 781, 847, 891, 901] 
+cpd checkoutservice_mem/1: 980.6s [451, 555, 901] 
+cpd checkoutservice_mem/2: 1006.6s [445, 616, 891, 902] 
+cpd checkoutservice_socket/1: 867.0s [304, 306, 687, 699, 902] 
+cpd checkoutservice_mem/3: 1110.9s [482, 509, 514, 519, 653, 663, 902] 
+cpd checkoutservice_socket/2: 841.1s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd checkoutservice_socket/3: 839.9s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd currencyservice_cpu/1: 699.4s [502, 516, 585, 728, 804, 902] 
+cpd currencyservice_cpu/2: 747.6s [530, 544, 559, 569, 758, 901] 
+cpd currencyservice_cpu/3: 723.7s [494, 658, 901] 
+cpd currencyservice_delay/1: 767.0s [501, 902] 
+cpd currencyservice_delay/2: 849.7s [306, 307, 322, 587, 602, 674, 901] 
+cpd currencyservice_disk/1: 787.6s [705, 753, 901] 
+cpd currencyservice_delay/3: 891.3s [373, 382, 504, 901] 
+cpd currencyservice_disk/2: 817.7s [548, 568, 582, 590, 901] 
+cpd currencyservice_disk/3: 847.8s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd currencyservice_loss/1: 911.0s [491, 902] 
+cpd currencyservice_loss/2: 862.6s [685, 835, 902] 
+cpd currencyservice_loss/3: 868.9s [585, 608, 715, 901] 
+cpd currencyservice_mem/1: 661.1s [471, 518, 670, 689, 699, 701, 901] 
+cpd currencyservice_mem/2: 686.0s [434, 471, 582, 901] 
+cpd currencyservice_mem/3: 686.7s [440, 518, 519, 573, 640, 902] 
+cpd currencyservice_socket/1: 643.5s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd currencyservice_socket/2: 641.7s [841, 902] 
+cpd currencyservice_socket/3: 681.7s [665, 674, 683, 690, 695, 713, 789, 820, 884, 901] 
+cpd emailservice_cpu/1: 728.3s [451, 466, 473, 480, 495, 505, 633, 636, 637, 638, 655, 856, 864, 901] 
+cpd emailservice_cpu/2: 684.3s [486, 901] 
+cpd emailservice_cpu/3: 659.3s [452, 902] 
+cpd emailservice_delay/1: 688.1s [460, 811, 876, 887, 901] 
+cpd emailservice_delay/2: 694.6s [446, 779, 863, 901] 
+cpd emailservice_delay/3: 662.6s [505, 902] 
+cpd emailservice_disk/1: 648.6s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd emailservice_disk/2: 641.0s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd emailservice_disk/3: 662.9s [607, 902] 
+cpd emailservice_loss/1: 694.5s [286, 289, 547, 889, 902] 
+cpd emailservice_loss/2: 685.4s [608, 894, 901] 
+cpd emailservice_loss/3: 663.3s [376, 625, 632, 692, 704, 861, 902] 
+cpd emailservice_mem/1: 653.9s [447, 859, 901] 
+cpd emailservice_mem/2: 663.5s [483, 677, 901] 
+cpd emailservice_mem/3: 648.1s [463, 578, 902] 
+cpd emailservice_socket/1: 653.4s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd emailservice_socket/2: 647.0s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd emailservice_socket/3: 619.9s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd frontend_cpu/1: 607.6s [531, 584, 590, 591, 598, 740, 825, 902] 
+cpd frontend_cpu/2: 677.8s [816, 883, 891, 901] 
+cpd frontend_cpu/3: 572.3s [461, 468, 471, 553, 575, 736, 739, 740, 746, 749, 773, 803, 902] 
+cpd frontend_delay/1: 824.1s [541, 902] 
+cpd frontend_delay/2: 805.2s [746, 901] 
+cpd frontend_disk/1: 612.5s [645, 658, 662, 715, 901] 
+cpd frontend_delay/3: 710.7s [527, 654, 741, 747, 752, 763, 767, 899, 901, 902] 
+cpd frontend_disk/2: 642.3s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd frontend_disk/3: 567.3s [415, 422, 424, 425, 427, 435, 522, 536, 538, 543, 579, 641, 747, 793, 796, 806, 839, 902] 
+cpd frontend_loss/1: 666.0s [473, 481, 572, 581, 856, 863, 902] 
+cpd frontend_loss/3: 600.6s [356, 359, 510, 546, 776, 807, 902] 
+cpd frontend_loss/2: 846.6s [688, 902] 
+cpd frontend_mem/1: 773.8s [470, 722, 744, 901] 
+cpd frontend_mem/2: 751.8s [439, 770, 901] 
+cpd frontend_mem/3: 565.4s [429, 442, 450, 505, 527, 528, 612, 630, 730, 756, 902] 
+cpd frontend_socket/1: 609.1s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd frontend_socket/2: 782.5s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd frontend_socket/3: 703.1s [514, 604, 681, 741, 870, 881, 886, 898, 899, 903] 
+cpd paymentservice_cpu/1: 874.1s [431, 444, 475, 480, 482, 487, 519, 525, 586, 596, 736, 757, 759, 813, 901] 
+cpd paymentservice_cpu/2: 922.5s [453, 485, 487, 840, 841, 848, 855, 867, 901] 
+cpd paymentservice_cpu/3: 848.3s [432, 475, 489, 490, 497, 760, 833, 901] 
+cpd paymentservice_delay/1: 863.3s [502, 780, 878, 896, 901] 
+cpd paymentservice_delay/2: 911.5s [581, 587, 624, 686, 763, 856, 862, 870, 871, 901] 
+cpd paymentservice_delay/3: 832.8s [498, 778, 798, 901, 902] 
+cpd paymentservice_disk/1: 895.2s [329, 340, 421, 772, 902] 
+cpd paymentservice_disk/2: 946.8s [863, 901] 
+cpd paymentservice_disk/3: 811.4s [457, 493, 507, 538, 562, 581, 584, 586, 629, 719, 720, 725, 765, 768, 844, 894, 902] 
+cpd paymentservice_loss/1: 901.8s [725, 901] 
+cpd paymentservice_loss/2: 982.1s [536, 633, 828, 902] 
+cpd paymentservice_loss/3: 884.8s [364, 583, 610, 688, 733, 901] 
+cpd paymentservice_mem/1: 892.2s [460, 694, 901] 
+cpd paymentservice_mem/2: 926.2s [450, 623, 901] 
+cpd paymentservice_mem/3: 905.4s [442, 654, 685, 902] 
+cpd paymentservice_socket/1: 873.2s [474, 485, 901] 
+cpd paymentservice_socket/2: 955.9s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd paymentservice_socket/3: 821.5s [256, 258, 309, 379, 407, 411, 413, 435, 475, 486, 492, 517, 522, 596, 613, 629, 668, 691, 695, 706, 707, 724, 765, 823, 902] 
+cpd productcatalogservice_cpu/1: 913.5s [487, 498, 534, 548, 550, 555, 602, 604, 901] 
+cpd productcatalogservice_cpu/2: 884.5s [472, 483, 498, 901] 
+cpd productcatalogservice_cpu/3: 843.0s [513, 713, 902] 
+cpd productcatalogservice_delay/1: 936.3s [485, 815, 885, 901] 
+cpd productcatalogservice_delay/2: 936.4s [477, 499, 645, 778, 826, 872, 880, 891, 900, 901] 
+cpd productcatalogservice_delay/3: 913.0s [494, 749, 833, 902] 
+cpd productcatalogservice_disk/1: 857.0s [873, 902] 
+cpd productcatalogservice_disk/2: 835.6s [353, 370, 470, 472, 902] 
+cpd productcatalogservice_disk/3: 664.4s [313, 432, 445, 448, 453, 474, 475, 485, 508, 549, 559, 597, 598, 601, 618, 636, 649, 687, 902] 
+cpd productcatalogservice_loss/1: 758.6s [520, 902] 
+cpd productcatalogservice_loss/2: 873.9s [514, 560, 831, 902] 
+cpd productcatalogservice_loss/3: 846.5s [594, 615, 645, 652, 668, 670, 703, 735, 901] 
+cpd productcatalogservice_mem/1: 867.6s [490, 567, 581, 583, 591, 901] 
+cpd productcatalogservice_mem/2: 868.6s [451, 476, 501, 676, 689, 760, 901] 
+cpd productcatalogservice_mem/3: 847.5s [454, 513, 565, 621, 690, 730, 766, 773, 774, 782, 901] 
+cpd productcatalogservice_socket/1: 832.6s [376, 409, 410, 439, 459, 485, 599, 626, 627, 640, 649, 652, 656, 657, 660, 663, 665, 680, 681, 686, 687, 692, 871, 881, 902] 
+cpd productcatalogservice_socket/2: 809.2s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd productcatalogservice_socket/3: 755.2s [485, 490, 491, 706, 885, 902] 
+cpd recommendationservice_cpu/1: 800.7s [548, 835, 853, 901] 
+cpd recommendationservice_cpu/2: 829.2s [726, 901] 
+cpd recommendationservice_cpu/3: 733.6s [487, 502, 591, 902] 
+cpd recommendationservice_delay/1: 824.3s [506, 732, 889, 901] 
+cpd recommendationservice_delay/2: 841.3s [469, 898, 901] 
+cpd recommendationservice_delay/3: 767.0s [480, 524, 527, 530, 533, 853, 902] 
+cpd recommendationservice_disk/1: 788.7s [818, 901] 
+cpd recommendationservice_disk/2: 756.3s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd recommendationservice_disk/3: 730.9s [823, 865, 875, 889, 890, 892, 893, 896, 901] 
+cpd recommendationservice_loss/1: 837.1s [425, 484, 730, 833, 901] 
+cpd recommendationservice_loss/2: 831.3s [484, 872, 901] 
+cpd recommendationservice_loss/3: 744.0s [532, 539, 549, 769, 901] 
+cpd recommendationservice_mem/1: 772.5s [435, 476, 480, 719, 901] 
+cpd recommendationservice_mem/2: 779.5s [447, 484, 492, 539, 577, 594, 601, 639, 642, 643, 644, 646, 653, 661, 847, 856, 858, 902] 
+cpd recommendationservice_mem/3: 764.0s [250, 256, 465, 491, 506, 768, 776, 777, 778, 781, 815, 832, 841, 868, 901] 
+cpd recommendationservice_socket/1: 827.9s [608, 613, 819, 821, 822, 825, 831, 901] 
+cpd recommendationservice_socket/2: 796.2s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd recommendationservice_socket/3: 758.7s [459, 476, 484, 550, 551, 555, 628, 630, 644, 648, 660, 696, 697, 698, 720, 736, 737, 740, 743, 747, 754, 755, 757, 772, 775, 777, 783, 901] 
+cpd shippingservice_cpu/1: 746.1s [449, 762, 789, 814, 877, 901] 
+cpd shippingservice_cpu/2: 744.7s [440, 445, 504, 508, 612, 902] 
+cpd shippingservice_cpu/3: 609.6s [496, 901] 
+cpd shippingservice_delay/1: 702.8s [458, 564, 573, 822, 866, 873, 880, 902] 
+cpd shippingservice_delay/3: 633.5s [459, 776, 777, 788, 791, 829, 846, 849, 885, 901] 
+cpd shippingservice_delay/2: 733.4s [488, 501, 530, 531, 549, 624, 654, 655, 660, 665, 789, 802, 832, 901] 
+cpd shippingservice_disk/1: 614.8s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd shippingservice_disk/2: 649.0s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd shippingservice_disk/3: 571.6s [842, 902] 
+cpd shippingservice_loss/1: 665.6s [734, 757, 782, 789, 793, 799, 800, 902] 
+cpd shippingservice_loss/2: 689.8s [587, 620, 640, 668, 707, 901] 
+cpd shippingservice_loss/3: 612.9s [536, 549, 658, 700, 900, 901] 
+cpd shippingservice_mem/1: 665.3s [446, 493, 505, 575, 576, 577, 578, 604, 609, 646, 648, 650, 769, 901] 
+cpd shippingservice_mem/2: 689.6s [465, 555, 559, 580, 583, 902] 
+cpd shippingservice_mem/3: 567.9s [499, 555, 568, 587, 597, 608, 687, 713, 738, 743, 782, 783, 784, 902] 
+cpd shippingservice_socket/1: 609.7s [901] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd shippingservice_socket/2: 618.8s [902] BARO raised IndexError: single positional indexer is out-of-bounds
+cpd shippingservice_socket/3: 559.0s [436, 487, 496, 552, 554, 690, 706, 714, 719, 755, 762, 830, 854, 878, 886, 901] 
+BARO_DONE
