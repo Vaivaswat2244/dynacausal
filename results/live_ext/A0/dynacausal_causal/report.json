@@ -1,0 +1,250 @@
+{
+ "norm": "causal",
+ "checkpoint": "results/d1_full_model.pt",
+ "model": {
+  "all": {
+   "n_fault_runs": 0,
+   "accuracy": {
+    "at_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    },
+    "no_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    }
+   },
+   "per_fault": {},
+   "per_service": {},
+   "time_to_diagnosis": {
+    "median_s": null,
+    "diagnosed": 0,
+    "never_within_fault": 0,
+    "share_never": null,
+    "n": 0
+   },
+   "false_alarms": {
+    "0.5": {
+     "no_fault_runs": 0.20147058823529412,
+     "pre_fault": null,
+     "during_fault": null
+    },
+    "0.7": {
+     "no_fault_runs": 0.17058823529411765,
+     "pre_fault": null,
+     "during_fault": null
+    },
+    "0.9": {
+     "no_fault_runs": 0.1338235294117647,
+     "pre_fault": null,
+     "during_fault": null
+    },
+    "n_windows": {
+     "no_fault_runs": 680,
+     "pre_fault": 0,
+     "during_fault": 0
+    }
+   }
+  },
+  "impactful": {
+   "n_fault_runs": 0,
+   "accuracy": {
+    "at_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    },
+    "no_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    }
+   },
+   "per_fault": {},
+   "per_service": {},
+   "time_to_diagnosis": {
+    "median_s": null,
+    "diagnosed": 0,
+    "never_within_fault": 0,
+    "share_never": null,
+    "n": 0
+   },
+   "false_alarms": {
+    "0.5": {
+     "no_fault_runs": 0.20147058823529412,
+     "pre_fault": null,
+     "during_fault": null
+    },
+    "0.7": {
+     "no_fault_runs": 0.17058823529411765,
+     "pre_fault": null,
+     "during_fault": null
+    },
+    "0.9": {
+     "no_fault_runs": 0.1338235294117647,
+     "pre_fault": null,
+     "during_fault": null
+    },
+    "n_windows": {
+     "no_fault_runs": 680,
+     "pre_fault": 0,
+     "during_fault": 0
+    }
+   }
+  },
+  "n_no_fault_runs": 20
+ },
+ "metric_jump": {
+  "all": {
+   "n_fault_runs": 0,
+   "accuracy": {
+    "at_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    },
+    "no_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    }
+   },
+   "per_fault": {},
+   "per_service": {},
+   "time_to_diagnosis": {
+    "median_s": null,
+    "diagnosed": 0,
+    "never_within_fault": 0,
+    "share_never": null,
+    "n": 0
+   }
+  },
+  "impactful": {
+   "n_fault_runs": 0,
+   "accuracy": {
+    "at_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    },
+    "no_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    }
+   },
+   "per_fault": {},
+   "per_service": {},
+   "time_to_diagnosis": {
+    "median_s": null,
+    "diagnosed": 0,
+    "never_within_fault": 0,
+    "share_never": null,
+    "n": 0
+   }
+  },
+  "n_no_fault_runs": 20
+ },
+ "error_count": {
+  "all": {
+   "n_fault_runs": 0,
+   "accuracy": {
+    "at_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    },
+    "no_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    }
+   },
+   "per_fault": {},
+   "per_service": {},
+   "time_to_diagnosis": {
+    "median_s": null,
+    "diagnosed": 0,
+    "never_within_fault": 0,
+    "share_never": null,
+    "n": 0
+   }
+  },
+  "impactful": {
+   "n_fault_runs": 0,
+   "accuracy": {
+    "at_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    },
+    "no_fault_time": {
+     "AC@1": null,
+     "AC@3": null,
+     "AC@5": null,
+     "Avg@5": null,
+     "MRR": null,
+     "n": 0
+    }
+   },
+   "per_fault": {},
+   "per_service": {},
+   "time_to_diagnosis": {
+    "median_s": null,
+    "diagnosed": 0,
+    "never_within_fault": 0,
+    "share_never": null,
+    "n": 0
+   }
+  },
+  "n_no_fault_runs": 20
+ },
+ "pipeline": {
+  "per_window_ms_median": 13.040564495895524,
+  "per_window_ms_p95": 68.15918198844884,
+  "load_features_per_run_s_median": 1.6903840965023846,
+  "load_features_per_run_s_max": 1.7957304949959507,
+  "n_windows_scored": 680,
+  "n_windows_skipped": 160,
+  "peak_rss_mb": 429.04296875
+ },
+ "share_feature_values_outside_0_1": {
+  "mean": 0.0,
+  "max": 0.0
+ }
+}
