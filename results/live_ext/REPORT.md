@@ -975,8 +975,7 @@ changes how often the values in it change. With 20 runs one run is
 fault types is in the model's training data. 13 of the 40 runs are impactful:
 dns 2 of 10, time 2 of 10, restart 4 of 10, podkill 5 of 10. With 40 runs one
 run is 0.025 of AC@1; with 13 it is 0.0769. Table 5a below is the per unseen
-fault type table (table 7 of the task). `baro_cpd_used` was still running
-when this was written. Per-run rankings: `results/live_ext/C/<method>/`.
+fault type table (table 7 of the task). Per-run rankings: `results/live_ext/C/<method>/`.
 
 Runs: 40 fault runs, of which 13 impactful; 0 no-fault runs.
 
@@ -996,6 +995,7 @@ Runs: 40 fault runs, of which 13 impactful; 0 no-fault runs.
 
 | method | AC@1 | AC@3 | AC@5 | Avg@5 | MRR | n |
 |---|---|---|---|---|---|---|
+| baro_cpd_used | 0.2500 | 0.4500 | 0.5750 | 0.4250 | 0.4096 | 40 |
 | dynacausal_causal | 0.1250 | 0.3000 | 0.5750 | 0.3200 | 0.3100 | 40 |
 | metric_jump | 0.0750 | 0.2750 | 0.4500 | 0.2650 | 0.2635 | 40 |
 | error_count | 0.0250 | 0.4750 | 0.4750 | 0.3850 | 0.2938 | 40 |
@@ -1020,6 +1020,10 @@ Runs: 40 fault runs, of which 13 impactful; 0 no-fault runs.
 
 | method | group | n | at AC@1 | at AC@3 | at AC@5 | at MRR | free AC@1 | free AC@3 | free AC@5 | free MRR |
 |---|---|---|---|---|---|---|---|---|---|---|
+| baro_cpd_used | dns | 10 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.3000 | 0.3000 | 0.3000 | 0.3760 |
+| baro_cpd_used | podkill | 10 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.4000 | 0.7000 | 0.7000 | 0.5524 |
+| baro_cpd_used | restart | 10 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.3000 | 0.8000 | 1.0000 | 0.5617 |
+| baro_cpd_used | time | 10 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.3000 | 0.1484 |
 | baro_inject | dns | 10 | 0.0000 | 0.4000 | 0.4000 | 0.2360 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | podkill | 10 | 0.0000 | 0.4000 | 0.5000 | 0.2661 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | restart | 10 | 0.0000 | 0.4000 | 0.5000 | 0.2554 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
@@ -1045,6 +1049,11 @@ Runs: 40 fault runs, of which 13 impactful; 0 no-fault runs.
 
 | method | group | n | at AC@1 | at AC@3 | at AC@5 | at MRR | free AC@1 | free AC@3 | free AC@5 | free MRR |
 |---|---|---|---|---|---|---|---|---|---|---|
+| baro_cpd_used | checkoutservice | 8 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.2500 | 0.5000 | 0.6250 | 0.4118 |
+| baro_cpd_used | currencyservice | 8 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.5000 | 0.5000 | 0.2626 |
+| baro_cpd_used | emailservice | 8 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.6250 | 0.7500 | 0.7500 | 0.7232 |
+| baro_cpd_used | productcatalogservice | 8 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.3750 | 0.1523 |
+| baro_cpd_used | recommendationservice | 8 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.3750 | 0.5000 | 0.6250 | 0.4982 |
 | baro_inject | checkoutservice | 8 | 0.0000 | 1.0000 | 1.0000 | 0.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | currencyservice | 8 | 0.0000 | 0.0000 | 0.2500 | 0.1415 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | emailservice | 8 | 0.0000 | 1.0000 | 1.0000 | 0.3333 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
@@ -1087,6 +1096,7 @@ Runs: 40 fault runs, of which 13 impactful; 0 no-fault runs.
 
 | method | AC@1 | AC@3 | AC@5 | Avg@5 | MRR | n |
 |---|---|---|---|---|---|---|
+| baro_cpd_used | 0.0000 | 0.3077 | 0.5385 | 0.2923 | 0.2363 | 13 |
 | dynacausal_causal | 0.0000 | 0.1538 | 0.4615 | 0.2154 | 0.2086 | 13 |
 | metric_jump | 0.0769 | 0.3846 | 0.4615 | 0.3231 | 0.3010 | 13 |
 | error_count | 0.0000 | 0.6923 | 0.6923 | 0.5538 | 0.3718 | 13 |
@@ -1111,6 +1121,10 @@ Runs: 40 fault runs, of which 13 impactful; 0 no-fault runs.
 
 | method | group | n | at AC@1 | at AC@3 | at AC@5 | at MRR | free AC@1 | free AC@3 | free AC@5 | free MRR |
 |---|---|---|---|---|---|---|---|---|---|---|
+| baro_cpd_used | dns | 2 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.0000 | 0.1181 |
+| baro_cpd_used | podkill | 5 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.4000 | 0.4000 | 0.2382 |
+| baro_cpd_used | restart | 4 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.5000 | 1.0000 | 0.3208 |
+| baro_cpd_used | time | 2 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.5000 | 0.1806 |
 | baro_inject | dns | 2 | 0.0000 | 0.0000 | 0.0000 | 0.1214 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | podkill | 5 | 0.0000 | 0.2000 | 0.4000 | 0.2417 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | restart | 4 | 0.0000 | 0.0000 | 0.2500 | 0.1503 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
@@ -1136,6 +1150,10 @@ Runs: 40 fault runs, of which 13 impactful; 0 no-fault runs.
 
 | method | group | n | at AC@1 | at AC@3 | at AC@5 | at MRR | free AC@1 | free AC@3 | free AC@5 | free MRR |
 |---|---|---|---|---|---|---|---|---|---|---|
+| baro_cpd_used | checkoutservice | 2 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.5000 | 0.2083 |
+| baro_cpd_used | currencyservice | 5 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.8000 | 0.8000 | 0.3583 |
+| baro_cpd_used | productcatalogservice | 5 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.4000 | 0.1504 |
+| baro_cpd_used | recommendationservice | 1 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.0000 | 0.1111 |
 | baro_inject | checkoutservice | 2 | 0.0000 | 1.0000 | 1.0000 | 0.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | currencyservice | 5 | 0.0000 | 0.0000 | 0.4000 | 0.1700 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | productcatalogservice | 5 | 0.0000 | 0.0000 | 0.0000 | 0.1405 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
@@ -1161,6 +1179,7 @@ Runs: 40 fault runs, of which 13 impactful; 0 no-fault runs.
 
 | method | ms/window median | ms/window p95 | load s/run median | windows scored | windows skipped | peak RSS MB | share of inputs outside 0..1 |
 |---|---|---|---|---|---|---|---|
+| baro_cpd_used | n/a | n/a | 415.8730 | n/a | n/a | n/a | n/a |
 | baro_inject | n/a | n/a | 0.2108 | n/a | n/a | n/a | n/a |
 | baro_inject_used | n/a | n/a | 0.1397 | n/a | n/a | n/a | n/a |
 | dynacausal_causal | 7.4750 | 9.1303 | 0.9229 | 1364 | 320 | 458.1250 | 0.0000 |
