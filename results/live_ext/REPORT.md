@@ -932,6 +932,76 @@ not change with the sampling rate.
 | 1% | metric_jump | all | 60 | 0.0167 | 0.1381 | 0.0667 | 0.2256 |
 | 1% | metric_jump | impactful | 43 | 0.0233 | 0.1555 | 0.0233 | 0.1974 |
 
+## What the batch A numbers say about the model (interpretation)
+
+This section is interpretation, not measurement. Every number in it is copied
+from the tables above. Batches B scrape, C and D are not recorded yet, so
+nothing here covers them.
+
+**1. The model drops by about half when it leaves the benchmark.** On the D1
+test split it scores AC@1 0.833. On the live cluster, given the fault time,
+it scores 0.4074 on all 162 fault runs and 0.5361 on the 97 impactful ones.
+
+**2. A method with no training does as well.** BARO on the same three metric
+families scores AC@1 0.4198 (all) and 0.5052 (impactful) given the fault
+time, and 0.3395 and 0.3918 without it, against the model's 0.3025 and
+0.3814. BARO uses no traces, no logs and no call graph. With 162 runs a
+difference of 0.03 is about 5 runs, so the two are level, not ranked. What
+this shows: on this test bed the trained parts of the model (Transformer,
+graph attention, logs, traces) add nothing measurable over "how far has each
+service moved from its own normal".
+
+**3. It depends on which fault it is.** AC@1 at fault time per fault type:
+cpu 0.9630, delay 0.5926, mem 0.3333, loss 0.2963, socket 0.2222, disk
+0.0370. BARO has the same profile (0.9259, 0.5556, 0.5185, 0.3704, 0.0370,
+0.1111) and is better on mem. Disk and socket faults were impactful in only
+8 and 7 of 27 runs and are barely visible in any recorded metric, so those
+two rows are a limit of the test bed more than of the model. Mem and loss
+are a model gap: the signal is there (BARO finds mem in 0.5185 of runs) and
+the model misses it.
+
+**4. It depends on which service it is.** Per service: frontend 0.7778,
+recommendation 0.5556, email 0.5, payment 0.5, productcatalog 0.4444,
+checkout 0.3333, currency 0.2222, cart 0.1667, shipping 0.1667. Cart and
+shipping were never root causes in the training data. The held-out
+experiment points the same way: a model trained without a service scores
+lower on that service's faults for all five services (for example email
+0.2222 against 0.5000). Those models also score lower on every other run
+(about 0.22 to 0.27 against 0.39 to 0.43), so part of that drop is simply
+less training data.
+
+**5. When wrong, it often blames a service that calls many others.** Of 96
+wrong top picks, frontend has 23 and checkoutservice 20. A fault lower down
+slows its callers, and the model does not separate "slow because of me"
+from "slow because of something I call". Paymentservice has 18 wrong picks
+and is not a caller, so this does not explain everything.
+
+**6. It raises alarms when nothing is wrong.** In the 20 no-fault runs the
+top score is above 0.9 in 13.4% of 680 windows. In the pre-fault part of
+fault runs it is above 0.9 in 35.4% of windows. The model always produces a
+ranking and has no way to say "no fault".
+
+**7. It needs to be told when the fault started.** AC@1 falls from 0.4074 to
+0.3025 without the fault time, and in 43.8% of runs the true service is
+never ranked first in any window during the fault.
+
+**8. It is sensitive to trace sampling.** On the same 60 runs AC@1 at fault
+time is 0.5667 with all traces, 0.3500 at 10% and 0.3500 at 1%. Latency and
+the three trace inputs all come from spans, so thinning the spans changes 5
+of the 13 inputs at once.
+
+### What could fix each gap (proposals, none tested yet)
+
+| Gap | Proposed change |
+|---|---|
+| Benchmark-to-live drop, unseen services (1, 4) | Feed every input as deviation from the service's own recent normal (median and spread) and remove anything that lets the model learn service identity |
+| No better than BARO (2) | Make BARO on three families the bar. Any learned part is kept only if it beats that bar on runs it was not tuned on |
+| Mem and loss missed (3) | Choose which inputs to trust on design runs, then freeze the choice; compare against equal weights |
+| Caller blame (5) | Discount the part of a caller's anomaly that its callees explain; keep it only if it beats the same discount on a randomly rewired graph |
+| False alarms, needs fault time (6, 7) | Put an onset detector in front that answers "no fault" or a start interval; score against a reference that ends before the onset |
+| Trace sampling (8) | Add an availability mask so a thinned input is marked as thin instead of read as a change |
+| Disk and socket (3) | No model change. Needs disk and socket metrics exported by the test bed |
+
 ## Superseded, pipeline bug: the 17 Nov 2026 numbers for the first 23 runs
 
 Kept so the history is visible. Do not quote these. Commit b313228, files in
