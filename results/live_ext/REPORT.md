@@ -324,8 +324,12 @@ Methods: `dynacausal_causal` is the Phase 1 model with causal scaling;
 `dynacausal_heldout_<service>` is the same model retrained on D1 without that
 root-cause service; `baro_inject` and `baro_cpd` are BARO on all six exported
 metric families; `baro_inject_used` is BARO on only the three families the
-model also gets (cpu, memory, network receive). `baro_cpd_used` was still
-running when this was written.
+model also gets (cpu, memory, network receive); `baro_cpd_used` is BARO's
+own change-point mode (no fault time given) on the same three families.
+Without the fault time `baro_cpd_used` scores AC@1 0.3395 (all, n=162) and
+0.3918 (impactful, n=97) against `dynacausal_causal` 0.3025 and 0.3814; it
+takes a median of 486.6 s per run on the laptop against 6.6 ms per window for
+the model.
 
 **Something that looked wrong, and what it was.** BARO on all six families
 ranked cartservice first in 78 of 162 runs. Its top-ranked columns were the
@@ -363,7 +367,7 @@ Runs: 162 fault runs, of which 97 impactful; 0 no-fault runs.
 | method | AC@1 | AC@3 | AC@5 | Avg@5 | MRR | n |
 |---|---|---|---|---|---|---|
 | baro_cpd | 0.0864 | 0.3395 | 0.4877 | 0.3148 | 0.2865 | 162 |
-| baro_cpd_used | n/a | n/a | n/a | n/a | n/a | 0 |
+| baro_cpd_used | 0.3395 | 0.6235 | 0.7469 | 0.5864 | 0.5208 | 162 |
 | dynacausal_causal | 0.3025 | 0.5432 | 0.6728 | 0.5136 | 0.4775 | 162 |
 | dynacausal_heldout_checkoutservice | 0.2778 | 0.4877 | 0.6543 | 0.4778 | 0.4511 | 162 |
 | dynacausal_heldout_currencyservice | 0.2160 | 0.4630 | 0.6790 | 0.4617 | 0.4175 | 162 |
@@ -419,6 +423,12 @@ Runs: 162 fault runs, of which 97 impactful; 0 no-fault runs.
 | baro_cpd | loss | 27 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.1481 | 0.4444 | 0.6667 | 0.3734 |
 | baro_cpd | mem | 27 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.1111 | 0.4815 | 0.5926 | 0.3319 |
 | baro_cpd | socket | 27 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0741 | 0.1852 | 0.1302 |
+| baro_cpd_used | cpu | 27 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.8519 | 1.0000 | 1.0000 | 0.9259 |
+| baro_cpd_used | delay | 27 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.5185 | 0.7778 | 0.8519 | 0.6661 |
+| baro_cpd_used | disk | 27 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0370 | 0.2963 | 0.5185 | 0.2620 |
+| baro_cpd_used | loss | 27 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.1111 | 0.5926 | 0.7778 | 0.3782 |
+| baro_cpd_used | mem | 27 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.4444 | 0.7407 | 0.8519 | 0.6149 |
+| baro_cpd_used | socket | 27 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0741 | 0.3333 | 0.4815 | 0.2778 |
 | baro_inject | cpu | 27 | 0.1481 | 0.4815 | 0.7037 | 0.3866 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | delay | 27 | 0.1481 | 0.5185 | 0.6667 | 0.4005 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | disk | 27 | 0.0370 | 0.3333 | 0.4444 | 0.2622 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
@@ -493,6 +503,15 @@ Runs: 162 fault runs, of which 97 impactful; 0 no-fault runs.
 | baro_cpd | productcatalogservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.1667 | 0.1380 |
 | baro_cpd | recommendationservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.2222 | 0.1444 |
 | baro_cpd | shippingservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.1111 | 0.2778 | 0.1482 |
+| baro_cpd_used | cartservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.3333 | 0.7778 | 0.8889 | 0.5704 |
+| baro_cpd_used | checkoutservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.5556 | 0.8333 | 0.9444 | 0.6972 |
+| baro_cpd_used | currencyservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.2222 | 0.6111 | 0.8889 | 0.4640 |
+| baro_cpd_used | emailservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.5556 | 0.6667 | 0.7222 | 0.6444 |
+| baro_cpd_used | frontend | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.1111 | 0.3333 | 0.4444 | 0.3055 |
+| baro_cpd_used | paymentservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.5000 | 0.9444 | 1.0000 | 0.7083 |
+| baro_cpd_used | productcatalogservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.1111 | 0.3333 | 0.4444 | 0.2972 |
+| baro_cpd_used | recommendationservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.3333 | 0.6667 | 0.7778 | 0.5318 |
+| baro_cpd_used | shippingservice | 18 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.3333 | 0.4444 | 0.6111 | 0.4686 |
 | baro_inject | cartservice | 18 | 0.7222 | 0.8889 | 0.8889 | 0.8187 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | checkoutservice | 18 | 0.2222 | 0.7222 | 0.7778 | 0.4666 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | currencyservice | 18 | 0.0000 | 0.7778 | 0.8333 | 0.3995 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
@@ -606,7 +625,7 @@ Runs: 162 fault runs, of which 97 impactful; 0 no-fault runs.
 | method | AC@1 | AC@3 | AC@5 | Avg@5 | MRR | n |
 |---|---|---|---|---|---|---|
 | baro_cpd | 0.1340 | 0.4227 | 0.5773 | 0.3938 | 0.3469 | 97 |
-| baro_cpd_used | n/a | n/a | n/a | n/a | n/a | 0 |
+| baro_cpd_used | 0.3918 | 0.6701 | 0.8041 | 0.6392 | 0.5672 | 97 |
 | dynacausal_causal | 0.3814 | 0.6186 | 0.7113 | 0.5753 | 0.5402 | 97 |
 | dynacausal_heldout_checkoutservice | 0.3505 | 0.5773 | 0.7010 | 0.5546 | 0.5203 | 97 |
 | dynacausal_heldout_currencyservice | 0.2062 | 0.4536 | 0.6804 | 0.4577 | 0.4142 | 97 |
@@ -662,6 +681,12 @@ Runs: 162 fault runs, of which 97 impactful; 0 no-fault runs.
 | baro_cpd | loss | 23 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.1739 | 0.4348 | 0.6522 | 0.3840 |
 | baro_cpd | mem | 12 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.1667 | 0.6667 | 0.7500 | 0.4118 |
 | baro_cpd | socket | 7 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.0000 | 0.1077 |
+| baro_cpd_used | cpu | 26 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.8846 | 1.0000 | 1.0000 | 0.9423 |
+| baro_cpd_used | delay | 21 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.4762 | 0.7143 | 0.8095 | 0.6263 |
+| baro_cpd_used | disk | 8 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.1250 | 0.3750 | 0.1906 |
+| baro_cpd_used | loss | 23 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0435 | 0.5217 | 0.7391 | 0.3207 |
+| baro_cpd_used | mem | 12 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.2500 | 0.7500 | 0.9167 | 0.5181 |
+| baro_cpd_used | socket | 7 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.1429 | 0.2857 | 0.5714 | 0.3206 |
 | baro_inject | cpu | 26 | 0.1538 | 0.4615 | 0.6923 | 0.3886 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | delay | 21 | 0.1429 | 0.4286 | 0.5714 | 0.3626 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | disk | 8 | 0.0000 | 0.5000 | 0.5000 | 0.2644 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
@@ -736,6 +761,15 @@ Runs: 162 fault runs, of which 97 impactful; 0 no-fault runs.
 | baro_cpd | productcatalogservice | 12 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.2500 | 0.1581 |
 | baro_cpd | recommendationservice | 10 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.0000 | 0.2000 | 0.1438 |
 | baro_cpd | shippingservice | 10 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.0000 | 0.1000 | 0.3000 | 0.1571 |
+| baro_cpd_used | cartservice | 13 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.4615 | 0.9231 | 1.0000 | 0.6859 |
+| baro_cpd_used | checkoutservice | 7 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.4286 | 0.5714 | 0.8571 | 0.5548 |
+| baro_cpd_used | currencyservice | 14 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.2857 | 0.7143 | 1.0000 | 0.5238 |
+| baro_cpd_used | emailservice | 10 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.6000 | 0.6000 | 0.6000 | 0.6424 |
+| baro_cpd_used | frontend | 12 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.1667 | 0.5000 | 0.5000 | 0.3807 |
+| baro_cpd_used | paymentservice | 9 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.8889 | 1.0000 | 1.0000 | 0.9444 |
+| baro_cpd_used | productcatalogservice | 12 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.1667 | 0.5000 | 0.6667 | 0.3871 |
+| baro_cpd_used | recommendationservice | 10 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.4000 | 0.7000 | 0.8000 | 0.5817 |
+| baro_cpd_used | shippingservice | 10 | 0.0000 | 0.0000 | 0.0000 | 0.0833 | 0.3000 | 0.5000 | 0.8000 | 0.4926 |
 | baro_inject | cartservice | 13 | 0.8462 | 0.9231 | 0.9231 | 0.8932 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | checkoutservice | 7 | 0.2857 | 0.7143 | 0.7143 | 0.4966 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
 | baro_inject | currencyservice | 14 | 0.0000 | 0.8571 | 0.9286 | 0.4291 | 0.0000 | 0.0000 | 0.0000 | 0.0833 |
@@ -832,6 +866,7 @@ Runs: 162 fault runs, of which 97 impactful; 0 no-fault runs.
 | method | ms/window median | ms/window p95 | load s/run median | windows scored | windows skipped | peak RSS MB | share of inputs outside 0..1 |
 |---|---|---|---|---|---|---|---|
 | baro_cpd | n/a | n/a | 805.2162 | n/a | n/a | n/a | n/a |
+| baro_cpd_used | n/a | n/a | 486.6097 | n/a | n/a | n/a | n/a |
 | baro_inject | n/a | n/a | 0.2347 | n/a | n/a | n/a | n/a |
 | baro_inject_used | n/a | n/a | 0.0901 | n/a | n/a | n/a | n/a |
 | dynacausal_causal | 6.6220 | 9.5810 | 1.0867 | 5514 | 1296 | 475.4648 | 0.0000 |
