@@ -932,6 +932,38 @@ not change with the sampling rate.
 | 1% | metric_jump | all | 60 | 0.0167 | 0.1381 | 0.0667 | 0.2256 |
 | 1% | metric_jump | impactful | 43 | 0.0233 | 0.1555 | 0.0233 | 0.1974 |
 
+### Batch B, scrape interval: 5, 30 and 60 s (recorded 1 to 2 Dec 2026)
+
+20 runs per setting: the 5 D1 services with cpu, mem, delay and loss, one
+repetition. Impactful: 17 of 20 at 5 s, 16 at 30 s, 13 at 60 s. The 15 s rows
+are the 60 batch A runs of the same services and faults (3 repetitions,
+recorded a week earlier), so that row has three times the runs. The exported
+metrics file has one row per second at every setting; the scrape interval
+changes how often the values in it change. `baro_cpd_used` for the three new
+settings was still running when this was written. With 20 runs one run is
+0.05 of AC@1. Per-run rankings: `results/live_ext/B_scrape<5s|30s|60s>/`.
+
+| setting | method | subset | n | AC@1 at fault | MRR at fault | AC@1 no fault time | MRR no fault time |
+|---|---|---|---|---|---|---|---|
+| 5s | dynacausal_causal | all | 20 | 0.5000 | 0.6892 | 0.3500 | 0.5489 |
+| 5s | dynacausal_causal | impactful | 17 | 0.5294 | 0.7078 | 0.3529 | 0.5693 |
+| 5s | baro_inject_used | all | 20 | 0.5500 | 0.6981 | n/a | n/a |
+| 5s | baro_inject_used | impactful | 17 | 0.5294 | 0.6742 | n/a | n/a |
+| 15s | dynacausal_causal | all | 60 | 0.5667 | 0.7037 | 0.5000 | 0.6646 |
+| 15s | dynacausal_causal | impactful | 43 | 0.6279 | 0.7564 | 0.5349 | 0.6907 |
+| 15s | baro_inject_used | all | 60 | 0.6333 | 0.7620 | n/a | n/a |
+| 15s | baro_inject_used | impactful | 43 | 0.6279 | 0.7555 | n/a | n/a |
+| 15s | baro_cpd_used | all | 60 | n/a | n/a | 0.5000 | 0.6568 |
+| 15s | baro_cpd_used | impactful | 43 | n/a | n/a | 0.4419 | 0.6138 |
+| 30s | dynacausal_causal | all | 20 | 0.3500 | 0.5767 | 0.2500 | 0.4705 |
+| 30s | dynacausal_causal | impactful | 16 | 0.3125 | 0.5687 | 0.2500 | 0.4762 |
+| 30s | baro_inject_used | all | 20 | 0.5000 | 0.6856 | n/a | n/a |
+| 30s | baro_inject_used | impactful | 16 | 0.5000 | 0.6694 | n/a | n/a |
+| 60s | dynacausal_causal | all | 20 | 0.4500 | 0.6350 | 0.4000 | 0.5848 |
+| 60s | dynacausal_causal | impactful | 13 | 0.3846 | 0.5974 | 0.3077 | 0.5356 |
+| 60s | baro_inject_used | all | 20 | 0.6500 | 0.7460 | n/a | n/a |
+| 60s | baro_inject_used | impactful | 13 | 0.5385 | 0.6606 | n/a | n/a |
+
 ## What the batch A numbers say about the model (interpretation)
 
 This section is interpretation, not measurement. Every number in it is copied
